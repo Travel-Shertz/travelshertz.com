@@ -24,7 +24,7 @@
     });
   });
 
-  var endpoint = "https://agii-vapi-bridge-9383.twil.io/web-contact";
+  var endpoint = "https://agii-web-intake-3319.twil.io/web-contact";
 
   function turnstileToken(form) {
     var el = form.querySelector('[name="cf-turnstile-response"]');
